@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d50">
+  <meta name="description" content="Math Classes By CP Sir - Bihar Board Class 9 and 10">
+  <title>Math Classes By CP Sir</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">CP</div>
+      <div><strong>Math Classes</strong><small>By - CP Sir</small></div>
+    </div>
+    <button id="installBtn" class="install" hidden>Install App</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">BIHAR BOARD • 2027</span>
+      <h1>पढ़ाई अब होगी<br><em>और आसान!</em></h1>
+      <p>Class 9 &amp; 10 के लिए वीडियो क्लास, नोट्स और अभ्यास एक ही जगह।</p>
+      <a class="primary" href="#classes">अपनी कक्षा चुनें</a>
+    </section>
+
+    <section id="classes" class="section">
+      <div class="section-heading"><div><span class="eyebrow">START LEARNING</span><h2>अपनी कक्षा चुनें</h2></div></div>
+      <div class="class-grid">
+        <button class="class-card" data-class="9"><span class="class-number">09</span><span><b>Class 9</b><small>कक्षा 9वीं</small></span><span class="arrow">→</span></button>
+        <button class="class-card" data-class="10"><span class="class-number">10</span><span><b>Class 10</b><small>कक्षा 10वीं</small></span><span class="arrow">→</span></button>
+      </div>
+    </section>
+
+    <section id="subjects" class="section" hidden>
+      <div class="section-heading"><div><span class="eyebrow">YOUR CLASSROOM</span><h2 id="classTitle">Class 10</h2></div><button id="backBtn" class="text-btn">← कक्षा बदलें</button></div>
+      <div class="subject-grid">
+        <button class="subject" data-subject="Maths"><span>📐</span><b>गणित</b><small>Maths</small></button>
+        <button class="subject" data-subject="Science"><span>🔬</span><b>विज्ञान</b><small>Science</small></button>
+        <button class="subject" data-subject="Social Science"><span>🌍</span><b>सामाजिक विज्ञान</b><small>SST</small></button>
+        <button class="subject" data-subject="Hindi"><span>📖</span><b>हिंदी</b><small>Hindi</small></button>
+        <button class="subject" data-subject="English"><span>🔤</span><b>अंग्रेज़ी</b><small>English</small></button>
+      </div>
+      <div id="subjectDetail" class="detail" hidden>
+        <h3 id="detailTitle">Maths</h3>
+        <div class="resource-grid">
+          <a class="resource" id="videoLink" href="#" target="_blank" rel="noopener"><span>▶️</span><b>Video Classes</b><small>YouTube पर पढ़ें</small></a>
+          <a class="resource" id="notesLink" href="#" target="_blank" rel="noopener"><span>📄</span><b>PDF Notes</b><small>नोट्स देखें</small></a>
+          <a class="resource" id="testLink" href="#" target="_blank" rel="noopener"><span>✍️</span><b>Practice Test</b><small>अभ्यास करें</small></a>
+        </div>
+        <p class="hint">इन लिंक को अपने YouTube Playlist, PDF और टेस्ट लिंक से जोड़ें।</p>
+      </div>
+    </section>
+
+    <section class="section quick">
+      <div class="section-heading"><div><span class="eyebrow">STUDY WITH US</span><h2>सीखना जारी रखें</h2></div></div>
+      <div class="quick-grid">
+        <a class="quick-card" id="liveLink" href="#" target="_blank" rel="noopener"><span>🔴</span><b>Live Classes</b><small>लाइव पढ़ाई</small></a>
+        <a class="quick-card" id="youtubeLink" href="#" target="_blank" rel="noopener"><span>▶️</span><b>YouTube Channel</b><small>वीडियो और Shorts</small></a>
+        <a class="quick-card" href="mailto:YOUR_EMAIL@example.com"><span>✉️</span><b>Contact</b><small>हमसे संपर्क करें</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><b>Math Classes By - CP Sir</b><span>Learn • Practice • Score High</span><small>यह शुरुआती संस्करण है। कंटेंट लिंक जल्द जोड़ें।</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
