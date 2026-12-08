@@ -11,7 +11,11 @@ const CONFIG = {
       "English": { video: "#", notes: "#", test: "#" }
     },
     "10": {
-      "Maths": { video: "#", notes: "#", test: "#" },
+      "Maths": {
+  video: "https://youtube.com/playlist?list=PLXVeL3ECUq3A&si=X_fnR7qG6q_kY7su",
+  notes: "#",
+  test: "#"
+},
       "Science": { video: "#", notes: "#", test: "#" },
       "Social Science": { video: "#", notes: "#", test: "#" },
       "Hindi": { video: "#", notes: "#", test: "#" },
